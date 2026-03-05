@@ -1,0 +1,75 @@
+
+#root {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #e0e7ef 0%, #f8fafc 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0;
+}
+
+.premium-bg {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: linear-gradient(120deg, #e0e7ef 0%, #f8fafc 100%);
+  padding-bottom: 4rem;
+}
+
+.premium-title {
+  font-size: 2.7rem;
+  font-weight: 800;
+  color: #1a2233;
+  margin-top: 2.5rem;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.01em;
+  text-shadow: 0 2px 8px #b6c6e0;
+}
+
+.premium-subtitle {
+  font-size: 1.3rem;
+  color: #4f5d75;
+  margin-bottom: 2.5rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
